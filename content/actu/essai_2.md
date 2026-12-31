@@ -1,6 +1,6 @@
 ---
 title: Formation de morphopsychologie
-date: GANGES 19, 20, 21, 26, 27 et 28 octobre 2026
+date: Nantes les 21, 22, 23 juin et 1er, 2 et 3 juillet 2027
 description: La morphopsychologie, un outil pour identifier les talents et
   renforcer les aptitudes
 ---
