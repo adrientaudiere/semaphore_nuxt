@@ -1,6 +1,6 @@
 ---
 title: Formation de morphopsychologie
-date: NANTES 12, 13, 14, 26, 27 et 28 novembre 2026
+date: Paris, les 3, 4, 5 JUIN et 17, 18 et 19 JUIN 2027
 description: La morphopsychologie, un outil pour identifier les talents et
   renforcer les aptitudes
 ---
